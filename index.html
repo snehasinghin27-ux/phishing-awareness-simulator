@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phishing Awareness Simulator</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎣 Phishing Awareness Simulator</h1>
+
+<p>
+Learn how phishing attacks work in a safe environment.
+Click the suspicious email below to see if you can identify the scam.
+</p>
+
+<div class="email">
+
+<h2>📧 Phishing Email Simulator</h2>
+
+<select id="emailType" onchange="changeEmail()">
+    <option value="amazon">Amazon Account Alert</option>
+    <option value="bank">Bank Security Alert</option>
+    <option value="paypal">PayPal Verification</option>
+</select>
+
+<div id="emailContent">
+
+<p><b>From:</b> support@amaz0n-security.com</p>
+
+<p><b>Subject:</b> Your Account Will Be Suspended!</p>
+
+<p>
+Dear User,
+<br><br>
+We detected unusual login activity.
+Your account will be permanently suspended unless you verify your account immediately.
+</p>
+
+</div>
+
+<button onclick="showWarning()">
+Verify Account
+</button>
+
+</div>
+
+<div id="result" class="result">
+Click the email button to start the simulation.
+</div>
+
+<div id="score" class="result">
+<h2>Safety Score</h2>
+<p>Your score will appear here.</p>
+</div>
+
+<h2>Training Progress</h2>
+
+<div class="progress">
+    <div id="progressBar" class="progress-bar">0%</div>
+</div>
+
+<hr>
+
+<h2>🧠 Phishing Awareness Quiz</h2>
+
+<form id="quizForm">
+
+<p><b>1. Which is a common sign of a phishing email?</b></p>
+<input type="radio" name="q1" value="a"> Professional company logo<br>
+<input type="radio" name="q1" value="b"> Urgent request to click a suspicious link<br>
+<input type="radio" name="q1" value="c"> Correct company domain<br><br>
+
+<p><b>2. Before clicking a link, you should always...</b></p>
+<input type="radio" name="q2" value="a"> Check the sender's email and URL<br>
+<input type="radio" name="q2" value="b"> Click immediately<br>
+<input type="radio" name="q2" value="c"> Ignore the sender<br><br>
+
+<p><b>3. What should you do if you receive a suspicious email?</b></p>
+<input type="radio" name="q3" value="a"> Reply to it<br>
+<input type="radio" name="q3" value="b"> Report and delete it<br>
+<input type="radio" name="q3" value="c"> Forward it to friends<br><br>
+
+<p><b>4. Why do attackers use phishing emails?</b></p>
+<input type="radio" name="q4" value="a"> To send advertisements<br>
+<input type="radio" name="q4" value="b"> To steal personal information<br>
+<input type="radio" name="q4" value="c"> To improve security<br><br>
+
+<p><b>5. Which feature adds extra protection to your account?</b></p>
+<input type="radio" name="q5" value="a"> MFA (Multi-Factor Authentication)<br>
+<input type="radio" name="q5" value="b"> Weak passwords<br>
+<input type="radio" name="q5" value="c"> Public Wi-Fi<br><br>
+
+<button type="button" onclick="checkQuiz()">
+Submit Quiz
+</button>
+
+</form>
+
+<div id="quizResult" class="result">
+Complete the quiz to see your score.
+</div>
+
+<hr>
+
+<h2>🏆 Completion Certificate</h2>
+
+<div id="certificateSection">
+    <p>Enter your name:</p>
+
+    <input type="text" id="username" placeholder="Your Name">
+
+    <br><br>
+
+    <button onclick="generateCertificate()">
+        Generate Certificate
+    </button>
+
+    <br><br>
+
+    <div id="certificate"></div>
+</div>
+
+<button onclick="resetSimulation()">
+Reset Simulation
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
